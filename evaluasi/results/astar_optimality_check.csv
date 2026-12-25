@@ -1,0 +1,2 @@
+pairs,astar_suboptimal,bfs_more_costly,max_diff,start,goal,bfs_cost,astar_cost
+30450,0,2667,6.0,"(4, 5)","(2, 8)",61.0,55.0

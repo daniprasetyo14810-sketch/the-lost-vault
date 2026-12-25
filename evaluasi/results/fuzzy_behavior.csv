@@ -1,0 +1,3 @@
+condition,health,energy,danger,priority,sanctuary,cost,route
+normal,100,100,8,16.7879,False,84.928,relic_1 > relic_2 > relic_6 > relic_5 > relic_4 > relic_3 > relic_7 > relic_8
+critical,20,20,15,83.2121,True,191.78,HEALING > relic_5 > relic_6 > relic_2 > relic_1 > relic_4 > relic_3 > relic_7 > relic_8

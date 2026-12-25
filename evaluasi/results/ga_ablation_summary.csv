@@ -1,0 +1,5 @@
+config,best,mean,std,mean_time_ms,mean_initial,optimal_hits,mean_first_optimal_gen
+K1 (dasar),81.0,81.0,0.0,17.29,187.0,5,28.8
+K2 (populasi 60),81.0,81.0,0.0,37.13,158.2,5,8.4
+K3 (generasi 140),81.0,81.0,0.0,34.88,187.0,5,28.8
+"K4 (mutasi 0,30)",81.0,81.0,0.0,17.99,187.0,5,11.6

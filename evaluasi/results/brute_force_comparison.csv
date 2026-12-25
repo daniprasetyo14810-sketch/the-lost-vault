@@ -1,0 +1,23 @@
+method,matrix_cost,consistent_cost,gap_percent,time_ms,evaluated,route
+Brute force (matriks GA),81.0,97.0,0.0,25.14,40320,relic_1 > relic_2 > relic_6 > relic_5 > relic_4 > relic_3 > relic_7 > relic_8
+GA K1 (dasar) seed 11,81.0,97.0,0.0,17.29,2130,
+GA K1 (dasar) seed 22,81.0,,0.0,17.555,2130,
+GA K1 (dasar) seed 33,81.0,,0.0,17.08,2130,
+GA K1 (dasar) seed 44,81.0,,0.0,17.252,2130,
+GA K1 (dasar) seed 55,81.0,,0.0,17.249,2130,
+GA K2 (populasi 60) seed 11,81.0,,0.0,35.463,4260,
+GA K2 (populasi 60) seed 22,81.0,,0.0,35.892,4260,
+GA K2 (populasi 60) seed 33,81.0,,0.0,35.665,4260,
+GA K2 (populasi 60) seed 44,81.0,,0.0,35.399,4260,
+GA K2 (populasi 60) seed 55,81.0,,0.0,35.044,4260,
+GA K3 (generasi 140) seed 11,81.0,,0.0,33.531,4230,
+GA K3 (generasi 140) seed 22,81.0,,0.0,34.088,4230,
+GA K3 (generasi 140) seed 33,81.0,,0.0,34.493,4230,
+GA K3 (generasi 140) seed 44,81.0,,0.0,34.22,4230,
+GA K3 (generasi 140) seed 55,81.0,,0.0,34.599,4230,
+"GA K4 (mutasi 0,30) seed 11",81.0,,0.0,17.803,2130,
+"GA K4 (mutasi 0,30) seed 22",81.0,,0.0,18.108,2130,
+"GA K4 (mutasi 0,30) seed 33",81.0,,0.0,17.608,2130,
+"GA K4 (mutasi 0,30) seed 44",81.0,,0.0,17.734,2130,
+"GA K4 (mutasi 0,30) seed 55",81.0,,0.0,17.553,2130,
+Brute force (biaya konsisten sel pendekatan),,97.0,,,40320,relic_1 > relic_2 > relic_5 > relic_6 > relic_3 > relic_4 > relic_7 > relic_8

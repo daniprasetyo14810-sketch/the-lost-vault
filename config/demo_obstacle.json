@@ -1,0 +1,585 @@
+{
+  "dungeon_id": "the_lost_vault_shattered_seal_01",
+  "name": "The Lost Vault: Shattered Seal",
+  "layout": {
+    "type": "serpentine_main_route_with_nine_chambers",
+    "room_count": 9,
+    "room_size_cells": [
+      7,
+      6
+    ],
+    "walkable_room_interior_cells": [
+      5,
+      4
+    ],
+    "vertical_transitions": [
+      [
+        20,
+        6
+      ],
+      [
+        20,
+        7
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        4,
+        13
+      ]
+    ],
+    "main_route_description": "East across upper Ancient Hall; south at east Guardian Outpost; west across Crystal Cavern; south at west Guardian Crypt; east across Forgotten Sanctuary to Final Gate."
+  },
+  "grid": {
+    "width": 25,
+    "height": 20,
+    "logical_cell_px": 32,
+    "movement": "four_direction"
+  },
+  "zones": [
+    {
+      "id": "ancient",
+      "name": "Ancient Hall",
+      "room_rows": [
+        0
+      ]
+    },
+    {
+      "id": "crystal",
+      "name": "Crystal Cavern",
+      "room_rows": [
+        1
+      ]
+    },
+    {
+      "id": "sanctuary",
+      "name": "Forgotten Sanctuary",
+      "room_rows": [
+        2
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "id": "entrance",
+      "name": "FORGOTTEN ENTRANCE",
+      "row": 0,
+      "column": 0,
+      "zone": "ancient",
+      "kind": "start",
+      "bounds": {
+        "x": 1,
+        "y": 1,
+        "width": 7,
+        "height": 6
+      }
+    },
+    {
+      "id": "treasure_north",
+      "name": "ANCIENT TREASURY",
+      "row": 0,
+      "column": 1,
+      "zone": "ancient",
+      "kind": "treasure",
+      "bounds": {
+        "x": 9,
+        "y": 1,
+        "width": 7,
+        "height": 6
+      }
+    },
+    {
+      "id": "monster_1",
+      "name": "GUARDIAN OUTPOST",
+      "row": 0,
+      "column": 2,
+      "zone": "ancient",
+      "kind": "monster",
+      "bounds": {
+        "x": 17,
+        "y": 1,
+        "width": 7,
+        "height": 6
+      }
+    },
+    {
+      "id": "treasure_west",
+      "name": "CRYSTAL CACHE CHAMBER",
+      "row": 1,
+      "column": 0,
+      "zone": "crystal",
+      "kind": "treasure",
+      "bounds": {
+        "x": 1,
+        "y": 7,
+        "width": 7,
+        "height": 6
+      }
+    },
+    {
+      "id": "healing",
+      "name": "SANCTUARY OF LIGHT",
+      "row": 1,
+      "column": 1,
+      "zone": "crystal",
+      "kind": "healing",
+      "bounds": {
+        "x": 9,
+        "y": 7,
+        "width": 7,
+        "height": 6
+      }
+    },
+    {
+      "id": "treasure_east",
+      "name": "TIDE VAULT",
+      "row": 1,
+      "column": 2,
+      "zone": "crystal",
+      "kind": "treasure",
+      "bounds": {
+        "x": 17,
+        "y": 7,
+        "width": 7,
+        "height": 6
+      }
+    },
+    {
+      "id": "monster_2",
+      "name": "LOWER GUARDIAN CRYPT",
+      "row": 2,
+      "column": 0,
+      "zone": "sanctuary",
+      "kind": "monster",
+      "bounds": {
+        "x": 1,
+        "y": 13,
+        "width": 7,
+        "height": 6
+      }
+    },
+    {
+      "id": "treasure_south",
+      "name": "VERDANT VAULT",
+      "row": 2,
+      "column": 1,
+      "zone": "sanctuary",
+      "kind": "treasure",
+      "bounds": {
+        "x": 9,
+        "y": 13,
+        "width": 7,
+        "height": 6
+      }
+    },
+    {
+      "id": "exit_room",
+      "name": "FINAL GATE ARENA",
+      "row": 2,
+      "column": 2,
+      "zone": "sanctuary",
+      "kind": "exit",
+      "bounds": {
+        "x": 17,
+        "y": 13,
+        "width": 7,
+        "height": 6
+      }
+    }
+  ],
+  "start": [
+    3,
+    3
+  ],
+  "exit_approach": [
+    20,
+    18
+  ],
+  "main_route_waypoints": [
+    "START",
+    "EAST TO ANCIENT TREASURY",
+    "EAST TO GUARDIAN OUTPOST",
+    "SOUTH TO TIDE VAULT",
+    "WEST THROUGH SANCTUARY AND CRYSTAL CACHE",
+    "SOUTH TO GUARDIAN CRYPT",
+    "EAST TO VERDANT VAULT",
+    "EAST TO FINAL GATE"
+  ],
+  "treasures": [
+    {
+      "id": "relic_1",
+      "name": "Ember Seal",
+      "cell": [
+        11,
+        3
+      ],
+      "room": "treasure_north",
+      "objective_type": "mandatory_seal"
+    },
+    {
+      "id": "relic_2",
+      "name": "King's Hoard",
+      "cell": [
+        13,
+        3
+      ],
+      "room": "treasure_north",
+      "objective_type": "optional_cache"
+    },
+    {
+      "id": "relic_3",
+      "name": "Tide Seal",
+      "cell": [
+        3,
+        10
+      ],
+      "room": "treasure_west",
+      "objective_type": "mandatory_seal"
+    },
+    {
+      "id": "relic_4",
+      "name": "Crystal Cache",
+      "cell": [
+        5,
+        10
+      ],
+      "room": "treasure_west",
+      "objective_type": "optional_cache"
+    },
+    {
+      "id": "relic_5",
+      "name": "Royal Cache",
+      "cell": [
+        19,
+        10
+      ],
+      "room": "treasure_east",
+      "objective_type": "optional_cache"
+    },
+    {
+      "id": "relic_6",
+      "name": "Mystic Cache",
+      "cell": [
+        21,
+        10
+      ],
+      "room": "treasure_east",
+      "objective_type": "optional_cache"
+    },
+    {
+      "id": "relic_7",
+      "name": "Verdant Seal",
+      "cell": [
+        11,
+        16
+      ],
+      "room": "treasure_south",
+      "objective_type": "mandatory_seal"
+    },
+    {
+      "id": "relic_8",
+      "name": "Forgotten Cache",
+      "cell": [
+        13,
+        16
+      ],
+      "room": "treasure_south",
+      "objective_type": "optional_cache"
+    }
+  ],
+  "rune_order": [
+    "ember",
+    "tide",
+    "verdant"
+  ],
+  "runes": [
+    {
+      "id": "ember",
+      "cell": [
+        12,
+        4
+      ]
+    },
+    {
+      "id": "tide",
+      "cell": [
+        12,
+        10
+      ]
+    },
+    {
+      "id": "verdant",
+      "cell": [
+        12,
+        16
+      ]
+    }
+  ],
+  "healing": [
+    12,
+    8
+  ],
+  "boss": [
+    20,
+    16
+  ],
+  "enemies": [
+    {
+      "id": "slime_1",
+      "kind": "slime",
+      "cell": [
+        20,
+        3
+      ]
+    },
+    {
+      "id": "zombie_1",
+      "kind": "zombie",
+      "cell": [
+        5,
+        15
+      ]
+    }
+  ],
+  "wayfinding_markers": [
+    {
+      "cell": [
+        6,
+        4
+      ],
+      "direction": "east",
+      "label": "NORTH ROUTE"
+    },
+    {
+      "cell": [
+        11,
+        4
+      ],
+      "direction": "east",
+      "label": "TO ANCIENT SEALS"
+    },
+    {
+      "cell": [
+        17,
+        4
+      ],
+      "direction": "east",
+      "label": "GUARDIAN WING"
+    },
+    {
+      "cell": [
+        20,
+        6
+      ],
+      "direction": "south",
+      "label": "TURN SOUTH"
+    },
+    {
+      "cell": [
+        18,
+        10
+      ],
+      "direction": "west",
+      "label": "WEST ROUTE"
+    },
+    {
+      "cell": [
+        10,
+        10
+      ],
+      "direction": "west",
+      "label": "TO SANCTUARY"
+    },
+    {
+      "cell": [
+        7,
+        10
+      ],
+      "direction": "west",
+      "label": "CRYSTAL WING"
+    },
+    {
+      "cell": [
+        4,
+        12
+      ],
+      "direction": "south",
+      "label": "TURN SOUTH"
+    },
+    {
+      "cell": [
+        7,
+        16
+      ],
+      "direction": "east",
+      "label": "SOUTH ROUTE"
+    },
+    {
+      "cell": [
+        14,
+        16
+      ],
+      "direction": "east",
+      "label": "TO VERDANT VAULT"
+    },
+    {
+      "cell": [
+        18,
+        16
+      ],
+      "direction": "east",
+      "label": "FINAL ARENA"
+    }
+  ],
+  "movement_costs": {
+    "floor": 1,
+    "rubble": 2,
+    "trap": 4,
+    "monster_zone": 4
+  },
+  "rubble": [
+    [
+      6,
+      3
+    ],
+    [
+      14,
+      9
+    ],
+    [
+      22,
+      15
+    ]
+  ],
+  "traps": [
+    [
+      5,
+      5
+    ],
+    [
+      22,
+      3
+    ],
+    [
+      2,
+      9
+    ],
+    [
+      14,
+      11
+    ],
+    [
+      2,
+      15
+    ],
+    [
+      22,
+      17
+    ]
+  ],
+  "pillars": [
+    [
+      2,
+      2
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      10,
+      2
+    ],
+    [
+      14,
+      5
+    ],
+    [
+      18,
+      2
+    ],
+    [
+      22,
+      5
+    ],
+    [
+      2,
+      11
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      10,
+      11
+    ],
+    [
+      14,
+      8
+    ],
+    [
+      18,
+      8
+    ],
+    [
+      22,
+      11
+    ],
+    [
+      2,
+      14
+    ],
+    [
+      6,
+      17
+    ],
+    [
+      10,
+      14
+    ],
+    [
+      14,
+      17
+    ],
+    [
+      18,
+      14
+    ],
+    [
+      22,
+      14
+    ]
+  ],
+  "obstacles": [
+    [
+      11,
+      4
+    ]
+  ],
+  "pickups": [
+    {
+      "item": "energy_potion",
+      "cell": [
+        2,
+        4
+      ]
+    },
+    {
+      "item": "health_potion",
+      "cell": [
+        16,
+        10
+      ]
+    },
+    {
+      "item": "energy_potion",
+      "cell": [
+        10,
+        8
+      ]
+    }
+  ]
+}

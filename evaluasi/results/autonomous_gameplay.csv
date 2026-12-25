@@ -1,0 +1,6 @@
+trial,fps,success,state,ai_status,game_time_s,health,energy,seals,caches,runes,boss_defeated,damage,hits,potions_used,sanctuary,rests,steps,movement_cost,manual_interventions,failure_reason,dodges,boss_slams_resolved,repeat_identical
+1,60,True,victory,COMPLETE,46.4,100.0,58.05,3,5,3,True,0.0,0,0,1,1,198,309.0,0,,2,2,True
+2,55,True,victory,COMPLETE,43.56,100.0,34.35,3,5,3,True,0.0,0,0,1,0,172,253.0,0,,2,2,True
+3,50,True,victory,COMPLETE,42.82,100.0,33.53,3,5,3,True,0.0,0,0,1,0,158,239.0,0,,2,2,True
+4,45,True,victory,COMPLETE,44.4,100.0,31.9,3,5,3,True,0.0,0,0,1,0,182,266.0,0,,2,2,True
+5,30,True,victory,COMPLETE,48.4,100.0,57.95,3,5,3,True,0.0,0,0,1,1,198,309.0,0,,2,2,True

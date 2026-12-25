@@ -1,0 +1,7 @@
+no,scenario,start,goal,steps,cost,expanded,time_ms,time_std_ms,dijkstra_cost,bfs_steps,bfs_cost,bfs_expanded,bfs_time_ms
+1,Start - Ember Seal,"(3, 3)","(11, 4)",9,9.0,11,0.1074,0.0158,9.0,9,10.0,23,0.0405
+2,Start - King's Hoard,"(3, 3)","(13, 4)",11,11.0,13,0.1155,0.0092,11.0,11,12.0,28,0.0487
+3,Start - Healing,"(3, 3)","(12, 8)",34,46.0,67,0.312,0.0194,46.0,34,47.0,93,0.1604
+4,Ember Seal - Royal Cache,"(12, 3)","(19, 9)",15,27.0,36,0.2042,0.0147,27.0,15,27.0,66,0.1125
+5,Forgotten Cache - Exit,"(14, 16)","(20, 18)",8,8.0,9,0.0747,0.014,8.0,8,8.0,35,0.058
+6,Start - Verdant Seal,"(3, 3)","(10, 16)",52,79.0,133,0.625,0.0434,79.0,52,80.0,138,0.2335

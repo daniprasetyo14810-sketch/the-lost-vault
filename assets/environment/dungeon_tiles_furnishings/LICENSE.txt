@@ -1,0 +1,5 @@
+LICENSE - Loot Drop Vendor
+- Use in commercial and non-commercial projects.
+- Modify the assets as you like.
+- Do NOT resell or redistribute the assets themselves, alone or in an asset pack.
+- Credit appreciated but not required: "Art by Loot Drop Vendor"

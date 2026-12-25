@@ -1,0 +1,22 @@
+Fantasy Heroes & Monsters: 12 Animated 32x32 Characters - Licence
+Version 1.0.0. Seller: Trend Factory.
+
+You may, after obtaining the pack from an authorised listing:
+- use the assets in any number of your own games, prototypes, game jams and
+  other interactive or video projects, commercial or non-commercial;
+- modify, recolour, crop and combine them with your own work;
+- ship them inside compiled or packaged projects, including on Steam,
+  consoles, mobile stores and itch.io.
+
+You may not:
+- resell, redistribute, sublicense or share the assets themselves, alone or
+  as part of another asset pack, template, tileset or sprite collection,
+  modified or not, paid or free;
+- use them in a logo or trademark, or claim you created them;
+- use them to train or fine-tune an AI model, or include them in a dataset.
+
+Credit is appreciated but not required ("Fantasy Heroes by Trend Factory").
+The assets are provided "as is", without warranty of any kind.
+
+These permissions apply regardless of the extent of copyright protection
+available for individual assets in your jurisdiction.
